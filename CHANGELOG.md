@@ -2,6 +2,13 @@
 
 All notable changes to this package are documented here.
 
+## 1.4.5 - 2026-12-09
+
+### Changed
+
+- Update Livt.IO to 1.9.2 to align transitive collection dependencies with the standard-library package set.
+- Public networking APIs, packet formats, and protocol contracts are unchanged.
+
 ## 1.4.4
 
 ### Changed
