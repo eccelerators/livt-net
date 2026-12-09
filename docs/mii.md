@@ -21,12 +21,18 @@ Use these registry dependencies in a consumer that constructs the IO components:
 
 ```toml
 [dependencies]
-"Livt.Net" = "1.4.0"
-"Livt.IO" = "1.5.0"
+"Livt.Net" = "1.4.4"
+"Livt.IO" = "1.9.1"
 ```
 
-Publish Livt.IO 1.5.0 before Livt.Net 1.4.0. Existing Net frame/protocol APIs are
+Livt.Net 1.4.4 depends on Livt.IO 1.9.1. Applications that construct IO components
+directly should use the same IO version. Existing Net frame/protocol APIs are
 unchanged. See [frame adapter construction](ethernet.md) for the MAC-to-Net wiring.
+
+Preserve the media clock contexts when wrapping MII signals. Livt.IO declares
+the read-domain provenance of its bridge ports and constructor inputs explicitly;
+wrappers must retain it rather than treating those signals as local to the MAC
+context.
 
 The normal package test catalog includes `MiiFrameTest` and `MiiFrame10Test`.
 Their sources and helper components live under `tests/`. They verify a complete

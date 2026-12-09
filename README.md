@@ -4,7 +4,7 @@
 It supports small Ethernet/IPv4 request/response stacks and bounded TCP control
 streams, IPv4 UDP datagrams, RAM-backed buffering and a Telnet terminal codec.
 
-Version 1.4.3 provides the following hardware-oriented components:
+Version 1.4.4 provides the following hardware-oriented components:
 
 - `Livt.Net.EthernetFrameParser`: fixed Ethernet II header parser.
 - `Livt.Net.EthernetFrameBuilder`: static Ethernet header encoding from explicit addresses.
@@ -35,15 +35,16 @@ Version 1.4.3 provides the following hardware-oriented components:
 
 ```toml
 [dependencies]
-"Livt.Net" = "1.4.3"
+"Livt.Net" = "1.4.4"
 ```
 
-Version 1.4.3 aligns its I/O dependency with the current standard-library
-package set. Component APIs and protocol contracts remain unchanged.
+Version 1.4.4 updates its I/O dependency to Livt.IO 1.9.1, including explicit
+clock-domain provenance for MII signals. Component APIs and network protocol
+contracts remain unchanged.
 
 See the [changelog](CHANGELOG.md) for release changes.
 
-`Livt.Net` depends on `Livt.IO 1.8.3` for byte-addressable RAM and selectable
+`Livt.Net` depends on `Livt.IO 1.9.1` for byte-addressable RAM and selectable
 storage implementations used by packet, TCP, TFTP and Ethernet frame I/O.
 Domain applications should depend on `Livt.Net`; add `Livt.IO` directly only
 when the application also uses I/O primitives itself.

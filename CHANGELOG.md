@@ -2,6 +2,17 @@
 
 All notable changes to this package are documented here.
 
+## 1.4.4
+
+### Changed
+
+- Update `Livt.IO` to 1.9.1, including context-preserving MII signal wiring.
+- Refresh dependency examples and Ethernet integration guidance.
+
+### Compatibility
+
+- Public networking APIs, packet formats and protocol contracts are unchanged.
+
 ## 1.4.3
 
 ### Changed
