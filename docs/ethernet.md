@@ -6,7 +6,7 @@
 RMII/MII pin handling or protocol implementations. Existing `NetworkService` and
 `FrameService` supply ARP/ICMP handling and response lifetime management.
 
-See [MII integration](mii.md) for Livt.IO 1.9.2 wiring and the included 10/100 Mb/s
+See [MII integration](mii.md) for Livt.IO 1.9.3 wiring and the included 10/100 Mb/s
 package tests. The same frame ownership contract applies to both media.
 
 ## Construction and ownership

@@ -21,11 +21,11 @@ Use these registry dependencies in a consumer that constructs the IO components:
 
 ```toml
 [dependencies]
-"Livt.Net" = "1.4.5"
-"Livt.IO" = "1.9.2"
+"Livt.Net" = "1.4.6"
+"Livt.IO" = "1.9.3"
 ```
 
-Livt.Net 1.4.5 depends on Livt.IO 1.9.2. Applications that construct IO components
+Livt.Net 1.4.6 depends on Livt.IO 1.9.3. Applications that construct IO components
 directly should use the same IO version. Existing Net frame/protocol APIs are
 unchanged. See [frame adapter construction](ethernet.md) for the MAC-to-Net wiring.
 
